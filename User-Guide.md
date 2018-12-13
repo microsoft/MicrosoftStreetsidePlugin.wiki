@@ -39,3 +39,5 @@ If you click on a blue vector bubble with your mouse and wait a little bit (depe
 
 ![undocking windows](https://github.com/Microsoft/MicrosoftStreetsidePlugin/blob/master/images/undockedwindows.jpg)
 
+### Reporting a Privacy Concern
+In order to report a privacy concern about the image to Microsoft (and any portion of the image that you select blurred out), scroll down to the bottom of the 360° viewer dialog panel and click on the link “Report a privacy concern to Microsoft”. This will result is a page opening in your web browser with a projected display of the 360° imagery and fields for reporting your privacy concern.
