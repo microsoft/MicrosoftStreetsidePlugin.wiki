@@ -3,7 +3,6 @@
 * Installing the Plugin	
 * Displaying the Streetside Imagery
 * Viewing Single Streetside Images
-* BING Aerial Imagery
 * Viewing 360° Streetside Imagery	
 * Reporting a Privacy Concern	
 
@@ -27,3 +26,16 @@ Once you have selected Streetside imagery wait a moment until the blue Bing vect
 By clicking on the tiny “tack” symbol    in the upper right corner of the dialog, you can undock and resize the panel, in order to better view the Streetside image.
 
 ![Enabling Streetside](https://github.com/Microsoft/MicrosoftStreetsidePlugin/blob/master/images/enablingstreetside.jpg)
+
+### Viewing Single Streetside Images
+Individual Streetside images are automatically displayed in the “Microsoft Streetside image” panel, which can be undocked and enlarged or maximized. The images appear in the panel when you place the mouse over a blue vector bubble.
+
+**You can fetch the images using shift/comma combo**
+
+![Fetching Images](https://github.com/Microsoft/MicrosoftStreetsidePlugin/blob/master/images/fetchingimages.jpg)
+
+### Viewing 360° Streetside Imagery
+If you click on a blue vector bubble with your mouse and wait a little bit (depending on the client machine and network connection, this can take several seconds), the 360° viewer toggle dialog will display a 360° cubemap image. The 360° viewer can be undocked and enlarged using the “tack” symbol, or even maximized to fill the entire screen.
+
+![undocking windows](https://github.com/Microsoft/MicrosoftStreetsidePlugin/blob/master/images/undockedwindows.jpg)
+
